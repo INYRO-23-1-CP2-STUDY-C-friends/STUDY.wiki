@@ -1,5 +1,6 @@
-_[참고] https://coding-hwije.tistory.com/37_
+- [참고] https://coding-hwije.tistory.com/37
 
+- 로컬 폴더와 연결하지 않고 바로 업로드하실 분은 상관 없습니다!
 
 ## 초기 세팅
 
